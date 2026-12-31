@@ -723,3 +723,27 @@
   .legal dl { grid-template-columns: 1fr; gap: 0; }
   .legal dd { margin-bottom: 0.75rem; }
 }
+
+/* Pages thématiques : reprennent la palette et les polices existantes. */
+.service-link { display:block; font-size:.86rem; font-weight:600; color:var(--blue-deep); margin:.7rem 0; text-underline-offset:.2em; }
+.topic-page .nav-logo { text-decoration:none; }
+.topic-hero { padding:clamp(2rem,6vw,5rem) clamp(1.5rem,8vw,12rem); background:linear-gradient(160deg,#e8f3fb,var(--bg)); text-align:center; }
+.topic-breadcrumb { text-align:left; font-size:.85rem; color:var(--text-soft); margin-bottom:2rem; }
+.topic-breadcrumb a, .topic-copy a, .topic-related a { color:var(--blue-deep); text-underline-offset:.2em; }
+.topic-hero h1 { font-size:clamp(2.4rem,5vw,4.2rem); margin:0 auto 1rem; max-width:900px; }
+.topic-intro { max-width:66ch; margin:0 auto 2rem; color:var(--text-soft); font-size:1.04rem; }
+.topic-page .btn-primary { display:inline-block; }
+.topic-layout { max-width:1100px; margin:auto; padding:clamp(2rem,5vw,4rem) 1.5rem; display:grid; grid-template-columns:minmax(0,1fr) minmax(240px,300px); gap:clamp(1.5rem,4vw,4rem); align-items:start; }
+.topic-copy h2, .topic-aside h2 { font-family:'Cormorant Garamond',serif; color:var(--blue-deep); font-weight:600; line-height:1.2; margin:2rem 0 .7rem; font-size:clamp(1.8rem,3vw,2.4rem); }
+.topic-copy h2:first-child { margin-top:0; }
+.topic-copy h3 { font-size:1rem; color:var(--blue-deep); margin:1.2rem 0 .4rem; }
+.topic-copy p { margin-bottom:.8rem; }
+.topic-aside { background:var(--white); border:1px solid var(--blue-pale); border-radius:var(--radius); padding:1.4rem; box-shadow:0 6px 24px rgba(44,74,110,.07); }
+.topic-aside img { width:100%; height:auto; max-height:290px; object-fit:cover; object-position:50% 30%; border-radius:var(--radius); }
+.topic-aside h2 { margin:1rem 0 .5rem; }
+.topic-aside p { margin:.6rem 0; font-size:.9rem; }
+.topic-aside .btn-primary { width:100%; text-align:center; margin-top:.8rem; }
+.topic-related { background:var(--white); padding:2.5rem clamp(1.5rem,8vw,12rem); }
+.topic-related ul { display:flex; flex-wrap:wrap; gap:.75rem 2rem; margin:0 0 1rem; list-style:none; }
+.topic-related ul a { font-weight:600; }
+@media (max-width:760px) { .topic-layout { grid-template-columns:1fr; } .topic-aside img { max-width:220px; } }
