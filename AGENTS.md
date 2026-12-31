@@ -2,7 +2,7 @@
 
 Site statique (HTML, CSS, JavaScript), sans étape de construction. Tout ce qui arrive sur `main` est publié sur https://www.michaelrossi.fr.
 
-- Ne travaille jamais sur `main` : crée une branche, puis une pull request avec un seul sujet. Jay relit et valide.
+- Ne travaille jamais sur `main` : crée une branche, puis une pull request avec un seul sujet. Quand les tests sont au vert et que Michael est d'accord, fusionne-la : aucune validation de Jay n'est nécessaire.
 - Lance les tests avant chaque commit. S'ils échouent, corrige le site, pas le test. Si un test ne correspond plus à un changement voulu, explique-le dans la pull request.
 - Première fois : `cd .github/tests && npm ci && npx playwright install chromium`
 - Ensuite : `npm test --prefix .github/tests`
